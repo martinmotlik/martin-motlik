@@ -73,13 +73,26 @@ with 0.4–0.8 s gaps, loudness −16 LUFS, peak ≤ −1 dBFS, MP3 44.1 kHz
 128–192 kbps. Ask for the final MP3 plus the transcript as `.md` and `.vtt`
 (speaker cues `<v Martin>` / `<v Sarah>`).
 
+Every take, including a scene re-recorded later, comes from the same tool
+(Text to Dialogue), the same model and settings, and is downloaded at
+**44.1 kHz** (MP3 44.1 kHz 192 kbps or PCM 44.1 kHz). A take saved at 16 kHz
+loses everything above 8 kHz and sounds muffled next to the others; EP 03
+shipped its first master with three such scenes (2026-12-20). A solo episode
+is still made in Text to Dialogue with one speaker: Text to Speech gave
+Martin's clone a darker voice than in EP 01/02.
+
 ## 3. Integration
 
 Follow "Adding an episode" in `assets/podcast/README.md`. In short:
 
 1. **Audio**: `assets/podcast/epNNN-<slug>.mp3`. Check it, don't re-encode:
-   duration, loudness (−16 ± 1 LUFS), peak, and that it starts with Sarah's
-   story and ends after "See you in the next one".
+   `node tools/podcast-audio-check.mjs <mp3> <chapters.json>` gives the
+   duration, loudness (−16 ± 1 LUFS), peak and, per chapter, level and
+   bandwidth; it fails on a muffled chapter (a take below 44.1 kHz) or one
+   more than 2 LU off. Compare its "air" column with EP 01/02 (about −9 dB):
+   that is how the voice should sound. Then listen to the first chapter and
+   one chapter change, and check that it starts with the opening story and
+   ends after "See you in the next one".
 2. **Captions**: `assets/podcast/epNNN-<slug>.vtt`; the last cue must end
    within 3 s of the audio length.
 3. **Transcript**: `podcast/episodes/epNNN-<slug>.md` with `### Title [m:ss]`

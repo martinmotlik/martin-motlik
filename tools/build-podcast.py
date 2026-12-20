@@ -242,8 +242,8 @@ def episode_card(ep, chapters):
           {picture(ep["cover"], 132, 264, "ep-cover")}
           <div class="ep-intro">
             <div class="ep-k-row"><div class="ep-k"><span data-i18n="pod_kicker">Insights Podcast</span> · {ep_tag(ep)} · {clock(ep["duration"])}</div>{plats}</div>
-            <h2 class="ep-t" id="episode-h" data-i18n="pod_title">Listen to the conversation</h2>
-            <p class="ep-d" data-i18n="pod_desc">Martin and his co-host Sarah work through this article with a practical case, in English.</p>
+            <h2 class="ep-t" id="episode-h" data-i18n="pod_title">{esc(ep.get("card_title", "Listen to the conversation"))}</h2>
+            <p class="ep-d" data-i18n="pod_desc">{esc(ep.get("card_desc", "Martin and his co-host Sarah work through this article with a practical case, in English."))}</p>
             <div class="ep-acts">
               <button class="pod-btn" type="button" data-pod-toggle="card"><span class="pod-btn-ic">{ICON}</span><span data-pod-label data-i18n="pod_play">Play episode</span></button>
               <a class="pod-btn2" href="{SHOW["page"]}" data-i18n="pod_all">All episodes →</a>

@@ -121,6 +121,10 @@ would only lose quality):
 Loudness measured with a BS.1770 meter written for this site (K-weighting,
 400 ms blocks, −70 / −10 gates); it reads the earlier voice-over within
 0.05 LU of its known value.
+`node tools/podcast-audio-check.mjs <episode.mp3> <chapters.json>` runs that
+meter and also checks every chapter's level and bandwidth (a take saved at
+16 kHz ends at 8 kHz and sounds muffled). EP 01 and EP 02 pass with the
+voice reaching about 16 kHz and "air" around −9 dB in every chapter.
 
 ## Hosting notes
 
