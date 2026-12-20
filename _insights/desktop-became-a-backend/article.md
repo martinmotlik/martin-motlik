@@ -28,11 +28,11 @@ A program is now worth as much as what it can reach, and what can reach it.
 
 BIM has won. A model with data in it is the normal starting point of a project, the way a CAD drawing was twenty years ago. So it no longer answers the question "why you?" What separates tools and teams today is what the model, the solver and the documents can talk to.
 
-Three things from my own year convinced me.
+Three things I saw in my own work this year convinced me.
 
 The first was my own prototype, which got an outlet, not a feature. I wrote a small MCP server for my model-review software: six read-only tools. Since then, ChatGPT and Gemini can list the elements in my test model, check it against information requirements and compare two revisions. I described that test in [A power outlet for AI](https://martinmotlik.com/insights/mcp-power-outlet-for-ai/). The prototype itself did not get a single new button.
 
-Then my own article was checked through it. While I was writing about that test, the numbers in the draft were verified against the model through the same six tools. One count I had planned turned out differently in the real model, and the text was corrected before it went out.
+Then it checked my own article. While I was writing about that test, the numbers in the draft were verified against the model through the same six tools. One count I had expected turned out differently in the real model, and the text was corrected before it went out.
 
 And on a learning platform I work on for a client, a webinar page now starts as a conversation. New content no longer begins in an admin form there. I describe it, a connector carries it into the platform as a draft, and a person publishes it.
 
@@ -48,7 +48,7 @@ My second PC is the best illustration I have. RFEM runs there, as it always did.
 
 Dlubal Software is my main client, so read this example with that in mind. I use it because I work with the product, and its documentation is public.
 
-Dlubal CALC is an AI workspace for structural engineers that runs in the browser. When a request needs a real analysis, it takes three steps. CALC hands it to the Dlubal Connector, a small helper program on the PC. The Connector passes it to RFEM 6 through the Dlubal API, the interface you would also use from a Python script. RFEM has to be installed, licensed and running on that computer, and it does not have to be reachable from the internet. [2] The solver I trust does the work. I just stopped clicking through it for every step.
+Dlubal CALC is an AI workspace for structural engineers that runs in the browser. When a request needs a real analysis, it goes through three steps. CALC hands it to the Dlubal Connector, a small helper program on the PC. The Connector passes it to RFEM 6 through the Dlubal API, the interface you would also use from a Python script. RFEM has to be installed, licensed and running on that computer, but it does not have to be reachable from the internet. [2] The solver I trust does the work. I just stopped clicking through it for every step.
 
 *\[Figure 2: Browser, Connector, RFEM. Where I ask, the bridge, where the work is done.\]*
 
@@ -68,7 +68,7 @@ For the figures in this article, I asked CALC about a steel hall that was open o
 
 I'm biased, and I'll say it anyway: in structural analysis, I see CALC as a pioneer. Dlubal opened RFEM 6 to AI assistants with an MCP server in January 2026. [4] CALC puts a complete working environment on top of that connection. The solver was always good. What is new is that it is connected.
 
-One thing does not move. Dlubal says about CALC reports that "the final sign-off stays with you." [3] That holds for every tool in this article.
+One thing does not change. Dlubal says about CALC reports that "the final sign-off stays with you." [3] That holds for every tool in this article.
 
 ## What building my own tools taught me
 
@@ -108,7 +108,7 @@ A small corner of my week already works this way. An agent runs on my Mac, reach
 
 I see three futures for a desktop program, and none of them is extinction. It can become the engine that runs behind a web or AI front end, today on my desk, later perhaps on a server. It can become a connected client that stays the place for detailed work and syncs with a cloud platform. Or it stays a specialist tool: offline, heavy, used by the few experts who need every option.
 
-Only in that last case is the program's own interface still the product. For vendors, that means the API, the documentation and the tool descriptions deserve the care that toolbars used to get. For engineers, it means the skill that ages best is not knowing where a button is. It is knowing what the program should be asked, and whether its answer is right.
+Only in that last case is the program's own interface still the product. For vendors, that means the API, the documentation and the tool descriptions deserve the care that toolbars used to get. For engineers, it means the skill that ages best is not knowing where a button is. It is knowing what to ask the program, and whether its answer is right.
 
 There is one question I can't answer yet. When an agent runs my licensed program all night, who is the user?
 

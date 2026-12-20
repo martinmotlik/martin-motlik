@@ -129,7 +129,7 @@ FIGS = {'Figure 2:': '03-chain', 'Figure 3:': '04-calc', 'Figure 4:': '05-doors'
 # Captures with no figure note in article.md (the doc), placed after a paragraph:
 # (section id, start of the paragraph) -> image. Numbering follows the page order.
 AFTER = {('calc', 'A design-standard question'): '07-servers',
-         ('calc', 'One thing does not move'): '08-check'}
+         ('calc', 'One thing does not change'): '08-check'}
 
 
 def smart(s):

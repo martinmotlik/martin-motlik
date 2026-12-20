@@ -77,5 +77,5 @@ Plan of the article's images, in the format of `_insights/mcp-power-outlet-for-a
 - **Title:** The number, checked in RFEM
 - **Alt text:** The same steel hall in RFEM 6. The answer in Dlubal CALC gives a maximum resultant displacement of 24.0 mm for LC 1, Self-weight; the RFEM color scale for global deformations tops out at 0.944 in, and a label between them reads 24.0 mm = 0.944 in.
 - **Tags:** Dlubal CALC, RFEM 6, verification, deformations, units
-- **Description:** Figure 4. The check: 24.0 mm in the answer is the 0.944 in at the top of RFEM's own color scale.
+- **Description:** Figure 4. The check: 24.0 mm in the answer is the 0.944 in at the top of RFEM’s own color scale.
 - **Copyright:** © 2026 Martin Motlík

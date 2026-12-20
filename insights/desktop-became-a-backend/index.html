@@ -129,7 +129,7 @@
               "name": "Architecture, engineering and construction industry"
             }
           ],
-          "wordCount": 2069,
+          "wordCount": 2071,
           "citation": [
             {
               "@type": "CreativeWork",
@@ -982,11 +982,11 @@ mark.tk{padding:1px 6px;border-radius:6px;background:#FEF3C7;color:#92400E;font-
 
       <p data-k="connectivity.p3">BIM has won. A model with data in it is the normal starting point of a project, the way a CAD drawing was twenty years ago. So it no longer answers the question “why you?” What separates tools and teams today is what the model, the solver and the documents can talk to.</p>
 
-      <p data-k="connectivity.p4">Three things from my own year convinced me.</p>
+      <p data-k="connectivity.p4">Three things I saw in my own work this year convinced me.</p>
 
       <p data-k="connectivity.p5">The first was my own prototype, which got an outlet, not a feature. I wrote a small MCP server for my model-review software: six read-only tools. Since then, ChatGPT and Gemini can list the elements in my test model, check it against information requirements and compare two revisions. I described that test in <a href="https://martinmotlik.com/insights/mcp-power-outlet-for-ai/" target="_blank" rel="noopener">A power outlet for AI</a>. The prototype itself did not get a single new button.</p>
 
-      <p data-k="connectivity.p6">Then my own article was checked through it. While I was writing about that test, the numbers in the draft were verified against the model through the same six tools. One count I had planned turned out differently in the real model, and the text was corrected before it went out.</p>
+      <p data-k="connectivity.p6">Then it checked my own article. While I was writing about that test, the numbers in the draft were verified against the model through the same six tools. One count I had expected turned out differently in the real model, and the text was corrected before it went out.</p>
 
       <p data-k="connectivity.p7">And on a learning platform I work on for a client, a webinar page now starts as a conversation. New content no longer begins in an admin form there. I describe it, a connector carries it into the platform as a draft, and a person publishes it.</p>
 
@@ -1002,7 +1002,7 @@ mark.tk{padding:1px 6px;border-radius:6px;background:#FEF3C7;color:#92400E;font-
 
       <p data-k="backend.p4">Dlubal Software is my main client, so read this example with that in mind. I use it because I work with the product, and its documentation is public.</p>
 
-      <p data-k="backend.p5">Dlubal CALC is an AI workspace for structural engineers that runs in the browser. When a request needs a real analysis, it takes three steps. CALC hands it to the Dlubal Connector, a small helper program on the PC. The Connector passes it to RFEM 6 through the Dlubal API, the interface you would also use from a Python script. RFEM has to be installed, licensed and running on that computer, and it does not have to be reachable from the internet.<a class="cite" id="cite-2" href="#src-2" aria-label="Source 2">2</a> The solver I trust does the work. I just stopped clicking through it for every step.</p>
+      <p data-k="backend.p5">Dlubal CALC is an AI workspace for structural engineers that runs in the browser. When a request needs a real analysis, it goes through three steps. CALC hands it to the Dlubal Connector, a small helper program on the PC. The Connector passes it to RFEM 6 through the Dlubal API, the interface you would also use from a Python script. RFEM has to be installed, licensed and running on that computer, but it does not have to be reachable from the internet.<a class="cite" id="cite-2" href="#src-2" aria-label="Source 2">2</a> The solver I trust does the work. I just stopped clicking through it for every step.</p>
 
       <figure class="fig" id="fig-1">
         <a class="fig-zoom" href="/assets/img/desktop-article-03-chain-1920.jpg" data-zoom-widths="1400 1920" aria-label="Enlarge figure 1" data-i18n-attr="aria-label:zoom_fig:1">
@@ -1093,7 +1093,7 @@ mark.tk{padding:1px 6px;border-radius:6px;background:#FEF3C7;color:#92400E;font-
 
       <p data-k="calc.p8">I’m biased, and I’ll say it anyway: in structural analysis, I see CALC as a pioneer. Dlubal opened RFEM 6 to AI assistants with an MCP server in January 2026.<a class="cite" id="cite-4" href="#src-4" aria-label="Source 4">4</a> CALC puts a complete working environment on top of that connection. The solver was always good. What is new is that it is connected.</p>
 
-      <p data-k="calc.p9">One thing does not move. Dlubal says about CALC reports that “the final sign-off stays with you.”<a class="cite" href="#src-3" aria-label="Source 3">3</a> That holds for every tool in this article.</p>
+      <p data-k="calc.p9">One thing does not change. Dlubal says about CALC reports that “the final sign-off stays with you.”<a class="cite" href="#src-3" aria-label="Source 3">3</a> That holds for every tool in this article.</p>
 
       <figure class="fig" id="fig-4">
         <a class="fig-zoom" href="/assets/img/desktop-article-08-check-1920.jpg" data-zoom-widths="1400 1920" aria-label="Enlarge figure 4" data-i18n-attr="aria-label:zoom_fig:4">
@@ -1117,7 +1117,7 @@ mark.tk{padding:1px 6px;border-radius:6px;background:#FEF3C7;color:#92400E;font-
           </picture>
           <span class="fig-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"></path><path d="M9 21H3v-6"></path><path d="M21 3l-7 7"></path><path d="M3 21l7-7"></path></svg></span>
         </a>
-        <figcaption data-k="calc.figcaption10"><span class="fig-n">Figure 4</span> The check: 24.0 mm in the answer is the 0.944 in at the top of RFEM&#x27;s own color scale.</figcaption>
+        <figcaption data-k="calc.figcaption10"><span class="fig-n">Figure 4</span> The check: 24.0 mm in the answer is the 0.944 in at the top of RFEM’s own color scale.</figcaption>
       </figure>
 
       <div class="h2-row"><h2 data-k="building.h21" id="building">What building my own tools taught me</h2><button class="ch-chip" type="button" data-pod-seek="440" data-pod-chip><span class="i-play" aria-hidden="true"></span><span><span data-i18n="chip_at">Listen from</span> <span class="cc-t">7:20</span></span></button></div>
@@ -1181,7 +1181,7 @@ mark.tk{padding:1px 6px;border-radius:6px;background:#FEF3C7;color:#92400E;font-
 
       <p data-k="agents.p5">I see three futures for a desktop program, and none of them is extinction. It can become the engine that runs behind a web or AI front end, today on my desk, later perhaps on a server. It can become a connected client that stays the place for detailed work and syncs with a cloud platform. Or it stays a specialist tool: offline, heavy, used by the few experts who need every option.</p>
 
-      <p data-k="agents.p6">Only in that last case is the program’s own interface still the product. For vendors, that means the API, the documentation and the tool descriptions deserve the care that toolbars used to get. For engineers, it means the skill that ages best is not knowing where a button is. It is knowing what the program should be asked, and whether its answer is right.</p>
+      <p data-k="agents.p6">Only in that last case is the program’s own interface still the product. For vendors, that means the API, the documentation and the tool descriptions deserve the care that toolbars used to get. For engineers, it means the skill that ages best is not knowing where a button is. It is knowing what to ask the program, and whether its answer is right.</p>
 
       <p data-k="agents.p7">There is one question I can’t answer yet. When an agent runs my licensed program all night, who is the user?</p>
 
