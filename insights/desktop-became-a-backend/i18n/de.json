@@ -143,7 +143,7 @@
   "calc.figcaption10": "<span class=\"fig-n\">Abbildung 4</span> Die Kontrolle: Die 24,0 mm in der Antwort sind die 0,944 in am oberen Ende der Farbskala in RFEM selbst.",
   "building.h21": "Was mich die Entwicklung eigener Tools gelehrt hat",
   "building.p2": "Ich entwickle für den Browser, weil die meisten, die ein Modell prüfen müssen, die Software nicht besitzen, in der es erstellt wurde.",
-  "building.p3": "Ich habe zwei Browser-Tools für IFC-Modelle: IFC Verify, einen öffentlichen Checker, und den Prototyp für die Modellprüfung. Der schwierige Teil war der 3D-Viewer. Schnittebenen, Ambient Shading und ein räumlicher Index, der die Auswahl von Elementen auch in großen Modellen schnell hält: All das war früher ein Grund, auf dem Desktop zu bleiben. Heute läuft es in einem Tab.",
+  "building.p3": "Mein eigenes Browser-Tool für IFC-Modelle ist der Prototyp für die Modellprüfung. Der schwierige Teil war der 3D-Viewer. Schnittebenen, Ambient Shading und ein räumlicher Index, der die Auswahl von Elementen auch in großen Modellen schnell hält: All das war früher ein Grund, auf dem Desktop zu bleiben. Heute läuft es in einem Tab.",
   "building.p4": "Drei Entscheidungen aus dieser Arbeit gehören in diesen Beitrag.",
   "building.p5": "Erstens: Der Link ist die Funktion. Im MCP-Test endete die Antwort mit einem Link, der das Modell mit drei hervorgehobenen Türen öffnete. Ein Link passt in eine E-Mail, eine Chatnachricht oder ein Ticket. Eine Desktop-Datei nicht.",
   "building.figcaption6": "<span class=\"fig-n\">Abbildung 5</span> Der Link aus dem MCP-Test öffnet das Modell mit den drei hervorgehobenen Türen.",

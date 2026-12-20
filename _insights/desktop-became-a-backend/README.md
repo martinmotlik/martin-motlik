@@ -39,7 +39,7 @@ written from earlier sessions, not from a published text.
 4. `connectivity`: the learning-platform example (a client's platform; publish or cut).
 5. `calc`: the three demos (model from a drawing, cross-section from a catalog sheet, instability diagnosed), the sentence "in structural analysis, I see CALC as a pioneer", and January 2026 for the RFEM 6 MCP server.
 6. `calc`: the `[TK]` (one concrete detail from a recording, in his words).
-7. `building`: IFC Verify by name; section planes, ambient shading, spatial index; the Revit plug-in as "scoped"; the connector instead of his own chatbot as something he is weighing.
+7. `building`: the model-review prototype as Martin's browser tool for IFC models (IFC Verify removed from the article on 2026-12-20 at his request); section planes, ambient shading, spatial index; the Revit plug-in as "scoped"; the connector instead of his own chatbot as something he is weighing.
 8. `agents`: the agent on his Mac that acts only after "Approved."
 9. `building`: Vancouver and Munich as the location examples; the closing "My own view" paragraph.
 10. The two sections that name Dlubal CALC should be read by Dlubal's product team before release.

@@ -136,3 +136,15 @@ the podcast transcript. Every string was found as given.
 Checks: `build-i18n.py --check` passes; EN/CS/DE at 1440 and 375 px: no
 horizontal overflow, no broken links or images; numbers and links still
 identical per block across the three languages.
+
+## IFC Verify removed 2026-12-20 (after release, branch `copy/remove-ifc-verify`)
+
+At Martin's request the article no longer names IFC Verify. One sentence
+changed in `building.p3`; nothing else in the paragraph moved. The podcast
+transcript never named it, so the audio and transcript stay as they are.
+IFC Verify stays on the homepage and the references pages, which are not
+part of this article.
+
+- EN: "I have two browser tools for IFC models: IFC Verify, a public checker, and the model-review prototype." → "My own browser tool for IFC models is the model-review prototype."
+- CS: „Mám dva prohlížečové nástroje pro modely IFC: veřejný kontrolní nástroj IFC Verify a prototyp na kontrolu modelů.“ → „Mým vlastním prohlížečovým nástrojem pro modely IFC je prototyp na kontrolu modelů.“
+- DE: „Ich habe zwei Browser-Tools für IFC-Modelle: IFC Verify, einen öffentlichen Checker, und den Prototyp für die Modellprüfung.“ → „Mein eigenes Browser-Tool für IFC-Modelle ist der Prototyp für die Modellprüfung.“

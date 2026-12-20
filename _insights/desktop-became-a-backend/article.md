@@ -74,7 +74,7 @@ One thing does not change. Dlubal says about CALC reports that "the final sign-o
 
 I build for the browser because most people who need to review a model do not own the software it was made in.
 
-I have two browser tools for IFC models: IFC Verify, a public checker, and the model-review prototype. The 3D viewer was the hard part. Section planes, ambient shading and a spatial index that keeps element picking fast in a large model: all of that used to be a reason to stay on the desktop. Today it runs in a tab.
+My own browser tool for IFC models is the model-review prototype. The 3D viewer was the hard part. Section planes, ambient shading and a spatial index that keeps element picking fast in a large model: all of that used to be a reason to stay on the desktop. Today it runs in a tab.
 
 Three decisions from that work belong in this article.
 

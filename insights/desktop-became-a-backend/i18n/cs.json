@@ -143,7 +143,7 @@
   "calc.figcaption10": "<span class=\"fig-n\">Obrázek 4</span> Kontrola: 24,0 mm z odpovědi odpovídá hodnotě 0,944 in na horním konci barevné stupnice přímo v RFEM.",
   "building.h21": "Co mě naučil vývoj vlastních nástrojů",
   "building.p2": "Vyvíjím pro prohlížeč, protože většina lidí, kteří potřebují model zkontrolovat, nemá software, ve kterém vznikl.",
-  "building.p3": "Mám dva prohlížečové nástroje pro modely IFC: veřejný kontrolní nástroj IFC Verify a prototyp na kontrolu modelů. Nejtěžší byl 3D prohlížeč. Řezové roviny, ambientní stínování a prostorový index, díky kterému zůstává výběr prvků rychlý i ve velkém modelu: to všechno bývalo důvodem zůstat na desktopu. Dnes to běží v záložce.",
+  "building.p3": "Mým vlastním prohlížečovým nástrojem pro modely IFC je prototyp na kontrolu modelů. Nejtěžší byl 3D prohlížeč. Řezové roviny, ambientní stínování a prostorový index, díky kterému zůstává výběr prvků rychlý i ve velkém modelu: to všechno bývalo důvodem zůstat na desktopu. Dnes to běží v záložce.",
   "building.p4": "Do tohoto článku patří tři rozhodnutí z té práce.",
   "building.p5": "Zaprvé: funkcí je odkaz. V testu s MCP končila odpověď odkazem, který otevřel model se zvýrazněnými trojími dveřmi. Odkaz se vejde do e-mailu, do zprávy v chatu i do tiketu. Soubor z desktopového programu ne.",
   "building.figcaption6": "<span class=\"fig-n\">Obrázek 5</span> Odkaz z testu s MCP otevře model se zvýrazněnými trojími dveřmi.",
