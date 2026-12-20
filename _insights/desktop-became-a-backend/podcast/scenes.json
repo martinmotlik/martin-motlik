@@ -1,0 +1,280 @@
+[
+ {
+  "scene": "1 · Ten connections",
+  "inputs": [
+   {
+    "speaker": "MARTIN",
+    "text": "While I was writing this article, I counted the connections plugged into the AI assistant I work with every day."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "Mail, calendar and files. The design tool and the social scheduler. The voice studio you're listening to right now. A learning platform I help run, my own Mac, and a small server I wrote myself, so the assistant can open my I-F-C test model."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "That's more than ten. And I mostly work for Dlubal Software, where I use countless others, because connecting our software this way is exactly the path we're on right now."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "Not one of them is a new program. Each one is just a line between programs I already had."
+   }
+  ]
+ },
+ {
+  "scene": "2 · Welcome",
+  "inputs": [
+   {
+    "speaker": "MARTIN",
+    "text": "[warmly] Welcome back to Insights. I'm Martin Motlík, and I work where software meets structural engineering."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "This episode is a little different. There's no Sarah today, just me. That's because everything you'll hear comes from my own working week, not from a market survey."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "And I'm convinced of one thing. In A-E-C, BIM no longer sets a firm or a product apart. It's simply expected. What decides who's competitive now is connectivity."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "I also build my own model-review software, so you'll hear about that too. Let's take it apart."
+   }
+  ]
+ },
+ {
+  "scene": "3 · A week in browser tabs",
+  "inputs": [
+   {
+    "speaker": "MARTIN",
+    "text": "Let me start with what my week actually looks like. Most of it happens in a browser, and the interesting part is what doesn't."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "In my browser tabs, I have web applications and platforms. Design files, the website I run, analytics, the AI assistant, the voice studio, and the 3D viewer of my own model-review prototype. And lately, thanks to my work for Dlubal Software, Dlubal Calc has become one of my main work tools."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "On the desktop, there's Ar-fem six. It's a Windows program, so it lives on a second PC, right next to my Mac."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "The line between the two isn't old versus new. What stayed on the desktop creates geometry or computes results. What reviews, publishes or explains has moved into a browser tab. Creation stayed heavy, and conversation got light."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "For a long time, those two worlds didn't talk to each other. I was the connection. I'd export here, upload there, and copy a number from one window into another. [chuckles] I was the cable."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "That's what changed. Every day, I work in a lot of web applications, and behind some of them, a desktop program is doing the actual work. And the part I really enjoy is that I don't have to leave Claude. From that one environment, I control several applications at the same time, through M-C-P connectors."
+   }
+  ]
+ },
+ {
+  "scene": "4 · BIM is the baseline",
+  "inputs": [
+   {
+    "speaker": "MARTIN",
+    "text": "So this is how I judge a program now. It's worth as much as what it can reach, and what can reach it."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "BIM has won. A model with data in it is simply where a project starts, the way a CAD drawing was twenty years ago. But that also means BIM no longer answers the question, \"Why you?\""
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "And I'd go one step further. I don't think we should be bothering users with file-format conversions anymore. Converting formats is a given. Whether someone sends me an I-F-C file or something else, I just need to open it somewhere, ideally through a connector, right in the browser."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "The format question was interesting before AI. Today, when we can work with almost any file the way we want, I don't think formats matter much. What matters is having the right connectors, or building them. So let's focus on opening any file, quickly and well, in a web interface."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "What convinced me that connectivity matters most was my own prototype. I wrote a small M-C-P server for it, with six read-only tools. With it, ChatGPT and Gemini can list the elements in my test model, check it against information requirements, and compare two revisions. And the prototype didn't get a single new button. The program stayed what it was. It just became reachable."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "Vendors talk this way now too. Autodesk calls Revit a \"Forma Connected Client.\" When the largest vendor in our industry describes its flagship desktop program by what it connects to, connectivity has become a product parameter, right next to solver speed and design standards."
+   }
+  ]
+ },
+ {
+  "scene": "5 · The engine under the desk",
+  "inputs": [
+   {
+    "speaker": "MARTIN",
+    "text": "Which brings me back to that second PC next to my Mac. The browser is becoming the place where I ask, and the desktop program is becoming the place where the work gets done."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "Ar-fem still runs there, as it always did. What changed is how I reach it."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "As I said at the start, I mostly work for Dlubal Software, so take this example with that in mind. I use it because I work with the product, and its documentation is public."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "Dlubal Calc is an AI workspace for structural engineers, and it runs in the browser. When a request needs a real analysis, Calc hands it to the Dlubal Connector, a small helper program on the PC. The Connector passes it to Ar-fem six through the Dlubal A-P-I, the same interface you'd use from a Python script."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "Ar-fem has to be licensed and running on that computer, but it doesn't have to be reachable from the internet. So the solver I trust still does the work. I've just stopped clicking through it, step by step."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "And here's the part I like. The same workspace also opens as a panel inside Ar-fem. So the web app sits inside the desktop program, and the desktop program sits behind the web app."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "They're no longer two products. They're two ends of one connection."
+   }
+  ]
+ },
+ {
+  "scene": "6 · One window instead of five",
+  "inputs": [
+   {
+    "speaker": "MARTIN",
+    "text": "What I value in Calc isn't the chat. It's that one environment connects things that used to live in five different windows. A design-standard question, a member check and the report all happen in one place. And every number tells you where it came from: the solver, a calculation skill, or the language model."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "For the figures in this article, I asked Calc about a steel hall that was open on my second PC. What's the maximum displacement under self-weight? The answer came back as twenty-four millimeters, and it named the Ar-fem results table the number came from."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "In Ar-fem itself, the color scale tops out at zero point nine four four inches. [chuckles] That's the same value. It's the solver's number."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "I'm biased, and I'll say it anyway: in structural analysis, I see Calc as a pioneer. Dlubal opened Ar-fem six to AI assistants with an M-C-P server in January twenty twenty-six, and Calc builds a whole working environment on top of that connection. The solver was always good. What's new is that it's connected."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "One thing doesn't change, though. Dlubal says it plainly about Calc reports: the final sign-off stays with you. And that's true for every tool in this episode."
+   }
+  ]
+ },
+ {
+  "scene": "7 · The link is the feature",
+  "inputs": [
+   {
+    "speaker": "MARTIN",
+    "text": "I'm building my own browser application for I-F-C models, a prototype where I try out new features. And I do it for one simple reason: most people who need to review a model don't own the software it was made in."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "The 3D viewer was the hard part. Section planes, shading, fast picking in a large model. That used to be a reason to stay on the desktop. Today it runs in a browser tab."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "That work led me to three decisions."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "The first is that the link is the feature. In my M-C-P test, the answer ended with a link that opened the model with three doors highlighted. A link fits into an email, a chat message or an issue. A desktop file doesn't."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "The second is that authoring stays where it is. Nobody reviews my test model in the program it was built in. So the Revit plug-in I've scoped does just one thing: it publishes the model to the web."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "And the third is a connector rather than my own chatbot. Instead of building an AI panel into the prototype, I'm considering a connector, so people can bring the AI assistant their firm already pays for. That's less code for me, and less to learn for them."
+   }
+  ]
+ },
+ {
+  "scene": "8 · What stays on the desk",
+  "inputs": [
+   {
+    "speaker": "MARTIN",
+    "text": "Now, not everything belongs in a browser tab. And the reasons are engineering reasons, not nostalgia."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "Heavy computation is the first. A large nonlinear analysis belongs on a workstation or a server, and the backend pattern keeps it there."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "Then there's offline work. A jobsite, or a client's closed network. Or the most ordinary case of all: I'm on a train, we go into a tunnel, the connection drops, and the web app drops with it. A browser tab without a connection is an empty one."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "[chuckles] Not all of us have Starlink everywhere yet. But the internet is reaching more and more places on the planet, and it's only moving forward. I think one day we won't even talk about web apps being unavailable."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "Reproducibility matters too. A desktop program has a version number I can write into a calculation report. A web app updates when the vendor decides. If a calculation is questioned in ten years, I want to know which version produced the number."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "And then there's data. Every connector is also a path for data. I want to know where project data travels and where it rests. It's the contracts that set the rules, not the vendor's landing page."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "In my own work, I haven't yet had a connector read something wrong or hand me a wrong result. The real work is in the setup: what exactly the connector may read, and where it can and can't reach. And I think we'll spend a lot of time on roles. When several colleagues use the same connectors, each of them should reach only what their role needs."
+   }
+  ]
+ },
+ {
+  "scene": "9 · Used more, opened less",
+  "inputs": [
+   {
+    "speaker": "MARTIN",
+    "text": "So where is all this heading? My guess is that desktop programs will be used more than ever, and opened less."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "I think desktop development will focus, above all, on connectivity, because connectivity opens new ways to control and work with software. Not with a mouse and a keyboard inside the program, but in a web chat, for example, by voice. Once a program can be driven through an A-P-I or an M-C-P server, its window becomes the place for the hard cases and the final check."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "A small corner of my week already works like this. An agent runs on my Mac, reaches a platform through a connector, prepares a routine decision, and emails me a proposal. It only acts after I reply, \"Approved.\""
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "The web is moving the same way. On engineering-software websites, I work with location-based content almost every day. One URL shows different content to a visitor in Vancouver and to a visitor in Munich. An installed program learns your language and design standards from a settings dialog. A connected one can know your market before the first click."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "So I see three futures for a desktop program, and none of them is extinction. It becomes an engine behind a web or AI front end, a connected client synced with a cloud platform, or a specialist tool, offline and heavy. Only in that last case is the program's own interface still the product."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "For engineers, that means the skill that ages best isn't knowing where a button is. It's knowing what to ask the program, and whether its answer is right."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "And there's one question I can't answer yet. When an agent runs my licensed program all night, who is the user?"
+   }
+  ]
+ },
+ {
+  "scene": "10 · Connected, not replaced",
+  "inputs": [
+   {
+    "speaker": "MARTIN",
+    "text": "If I had to put this whole episode into one line, it would be this. BIM is the baseline. Connectivity is what separates tools and teams now. The browser is where the connections meet, and the desktop program is the engine they reach."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "[warmly] I don't miss installers, and I don't miss being the cable between two programs. But I do want the solvers I trust to keep existing, and I'm glad they're getting connected instead of replaced."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "In a few years, asking which of your programs are desktop and which are web will sound like asking which of your files are on the C drive."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "The full article, with the screenshots, is on martinmotlik dot com, under Insights. And if you see it differently, I'd like to hear it. I'm on LinkedIn, and I'm always happy to compare notes."
+   },
+   {
+    "speaker": "MARTIN",
+    "text": "[warmly] Thanks for listening, and Merry Christmas. See you in the next one."
+   }
+  ]
+ }
+]

@@ -114,6 +114,38 @@
    },
    "note": "Episode produced with AI voices from this article. Script reviewed by Martin.",
    "disclosure": "Martin's voice is an AI clone of his own voice; Sarah is a fictional co-host voiced by AI. Produced with ElevenLabs."
+  },
+  {
+   "number": 3,
+   "slug": "ep003-desktop-became-a-backend",
+   "title": "Your desktop just became a backend: the age of connectors",
+   "article": "/insights/desktop-became-a-backend/",
+   "category": "AI in AEC",
+   "published": "2026-12-20T12:45:00+01:00",
+   "audio": "/assets/podcast/ep003-desktop-became-a-backend.mp3",
+   "duration": 772,
+   "captions": "/assets/podcast/ep003-desktop-became-a-backend.vtt",
+   "transcript": "podcast/episodes/ep003-desktop-became-a-backend.md",
+   "cover": "/assets/podcast/cover-ep03-v2",
+   "hero": "desktop-article-01-hero",
+   "hero_alt": "Two cards joined by a thin line: on the left, “Browser” with a globe icon on a blue background of flowing light streaks; on the right, “Desktop” with a chip icon in front of the frame of a steel hall, colored by its deformations, on a dark background.",
+   "teaser": "A solo episode. Martin counts more than ten connections on the AI assistant he works with every day, then walks through his own week: what moved into a tab, what stayed on the desktop, and why the number in a browser chat can still come from the solver he trusts.",
+   "summary": "BIM is the baseline; connectivity is what separates tools and teams now. From his own work, Martin talks about controlling several applications from one AI environment, Dlubal CALC in front of RFEM 6, what should not move into a tab yet, and where he thinks desktop and web applications are heading.",
+   "_card": "Optional: the heading and line on the episode card in the article. Default: the two-voice text (\"Listen to the conversation\", Martin and his co-host Sarah).",
+   "card_title": "Listen to the episode",
+   "card_desc": "Martin talks through this article from his own working week, in English.",
+   "_h2": "Chapter chips next to the article's H2s: H2 id → chapter start (seconds).",
+   "h2": {
+    "tabs": 74,
+    "connectivity": 171,
+    "backend": 274,
+    "calc": 362,
+    "building": 440,
+    "limits": 513,
+    "agents": 614
+   },
+   "note": "Episode produced with an AI voice from this article. Script reviewed by Martin.",
+   "disclosure": "Martin's voice is an AI clone of his own voice. Produced with ElevenLabs. Dlubal Software, whose product is discussed, is Martin's main client."
   }
  ]
 }

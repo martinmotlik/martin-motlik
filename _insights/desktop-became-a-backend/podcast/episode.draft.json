@@ -1,0 +1,30 @@
+{
+ "_draft": "Draft of the EP 03 object for podcast/podcast.json. Duration and h2 chapter starts are filled from the final audio (final/). Add it only at release with 'published' (ISO with offset, not in the future); keep the slug forever.",
+ "number": 3,
+ "slug": "ep003-desktop-became-a-backend",
+ "title": "Your desktop just became a backend: the age of connectors",
+ "article": "/insights/desktop-became-a-backend/",
+ "category": "AI in AEC",
+ "published": "TBD (ISO with offset, not in the future at release)",
+ "audio": "/assets/podcast/ep003-desktop-became-a-backend.mp3",
+ "duration": 772,
+ "captions": "/assets/podcast/ep003-desktop-became-a-backend.vtt",
+ "transcript": "podcast/episodes/ep003-desktop-became-a-backend.md",
+ "cover": "/assets/podcast/cover-ep03-v2",
+ "hero": "desktop-article-01-hero",
+ "hero_alt": "RFEM 6, faded, showing a steel hall with a colored map of displacements under self-weight. In front, two Dlubal CALC panels: the question asking for the maximum displacement of the hall open in RFEM 6, and Mia’s answer, 24.0 mm, with its source table in RFEM 6.",
+ "teaser": "A solo episode. Martin counts more than ten connections on the AI assistant he works with every day, then walks through his own week: what moved into a tab, what stayed on the desktop, and why the number in a browser chat can still come from the solver he trusts.",
+ "summary": "BIM is the baseline; connectivity is what separates tools and teams now. From his own work, Martin talks about controlling several applications from one AI environment, Dlubal CALC in front of RFEM 6, what should not move into a tab yet, and where he thinks desktop and web applications are heading.",
+ "_h2": "Chapter chips next to the article's H2s: H2 id → chapter start (seconds).",
+ "h2": {
+  "tabs": 75,
+  "connectivity": 171,
+  "backend": 274,
+  "calc": 362,
+  "building": 440,
+  "limits": 513,
+  "agents": 615
+ },
+ "note": "Episode produced with an AI voice from this article. Script reviewed by Martin.",
+ "disclosure": "Martin's voice is an AI clone of his own voice. Produced with ElevenLabs. Dlubal Software, whose product is discussed, is Martin's main client."
+}

@@ -1,0 +1,45 @@
+{
+ "_about": "Manifest of one Insights package. Read by tools/insights/check-package.py and drive-stage.py; rules in .claude/skills/insights-article/SKILL.md.",
+ "slug": "desktop-became-a-backend",
+ "number": 3,
+ "title": "Your desktop just became a backend: the age of connectors",
+ "short_name": "Desktop as a backend",
+ "category": "AI in AEC",
+ "core_line": "BIM is the baseline. Connectivity is the parameter.",
+ "urls": {
+  "en": "/insights/desktop-became-a-backend/",
+  "cs": "/cs/insights/desktop-se-stal-backendem/",
+  "de": "/de/insights/desktop-wird-zum-backend/"
+ },
+ "hero": "desktop-article-01-hero",
+ "episode": "ep003-desktop-became-a-backend",
+ "teasers": [],
+ "published": {
+  "article": "",
+  "episode": ""
+ },
+ "site": {
+  "_about": "On the site: tools/build-i18n.py builds the CS/DE versions, sitemap entry and list card from this block and \"urls\".",
+  "lastmod": "2026-12-20",
+  "english_markers": [
+   "Desktop as a backend",
+   "Dec 20, 2026",
+   "9 min read"
+  ]
+ },
+ "forbidden": [
+  "Motlar",
+  "Tectus",
+  "Komořanská",
+  "Komoranska",
+  "Dlubal Academy",
+  "Hermes"
+ ],
+ "drive": {
+  "folder": "03 desktop-became-a-backend · Desktop as a backend",
+  "url": "",
+  "id": "",
+  "subfolders": {},
+  "uploaded": {}
+ }
+}

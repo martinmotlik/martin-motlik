@@ -26,6 +26,21 @@
   <podcast:locked owner="motlik.martin@icloud.com">yes</podcast:locked>
   <podcast:person role="host" href="https://martinmotlik.com/">Martin Motlík</podcast:person>
   <item>
+    <title>Your desktop just became a backend: the age of connectors</title>
+    <link>https://martinmotlik.com/insights/desktop-became-a-backend/</link>
+    <guid isPermaLink="false">martinmotlik.com/podcast/ep003-desktop-became-a-backend</guid>
+    <pubDate>Sun, 20 Dec 2026 12:45:00 +0100</pubDate>
+    <description><![CDATA[<p>BIM is the baseline; connectivity is what separates tools and teams now. From his own work, Martin talks about controlling several applications from one AI environment, Dlubal CALC in front of RFEM 6, what should not move into a tab yet, and where he thinks desktop and web applications are heading.</p><p>Chapters:</p><ul><li>0:00 Ten connections</li><li>0:40 Welcome</li><li>1:14 A week in browser tabs</li><li>2:51 BIM is the baseline</li><li>4:34 The engine under the desk</li><li>6:02 One window instead of five</li><li>7:20 The link is the feature</li><li>8:33 What stays on the desk</li><li>10:14 Used more, opened less</li><li>11:58 Connected, not replaced</li></ul><p>Read the article: <a href="https://martinmotlik.com/insights/desktop-became-a-backend/">Your desktop just became a backend: the age of connectors</a></p><p>Martin&#x27;s voice is an AI clone of his own voice. Produced with ElevenLabs. Dlubal Software, whose product is discussed, is Martin&#x27;s main client.</p>]]></description>
+    <enclosure url="https://op3.dev/e/martinmotlik.com/assets/podcast/ep003-desktop-became-a-backend.mp3" length="18525661" type="audio/mpeg"/>
+    <itunes:image href="https://martinmotlik.com/assets/podcast/cover-ep03-v2-3000.jpg"/>
+    <itunes:duration>772</itunes:duration>
+    <itunes:episode>3</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+    <podcast:transcript url="https://martinmotlik.com/assets/podcast/ep003-desktop-became-a-backend.vtt" type="text/vtt" language="en" rel="captions"/>
+    <podcast:chapters url="https://martinmotlik.com/assets/podcast/ep003-desktop-became-a-backend.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
     <title>A power outlet for AI: what MCP means for AEC</title>
     <link>https://martinmotlik.com/insights/mcp-power-outlet-for-ai/</link>
     <guid isPermaLink="false">martinmotlik.com/podcast/ep002-power-outlet-for-ai</guid>

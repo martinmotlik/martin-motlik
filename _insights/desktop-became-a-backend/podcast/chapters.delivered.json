@@ -1,0 +1,45 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Ten connections"
+  },
+  {
+   "startTime": 40,
+   "title": "Welcome"
+  },
+  {
+   "startTime": 75,
+   "title": "A week in browser tabs"
+  },
+  {
+   "startTime": 171,
+   "title": "BIM is the baseline"
+  },
+  {
+   "startTime": 274,
+   "title": "The engine under the desk"
+  },
+  {
+   "startTime": 362,
+   "title": "One window instead of five"
+  },
+  {
+   "startTime": 440,
+   "title": "The link is the feature"
+  },
+  {
+   "startTime": 513,
+   "title": "What stays on the desk"
+  },
+  {
+   "startTime": 615,
+   "title": "Used more, opened less"
+  },
+  {
+   "startTime": 719,
+   "title": "Connected, not replaced"
+  }
+ ]
+}

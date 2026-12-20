@@ -329,6 +329,53 @@
       }
     ]
   },
+  "desktop-article-01-hero": {
+    "slug": "desktop-article-01-hero",
+    "source": "images/desktop-article-01-hero.jpg",
+    "sourceWidth": 1920,
+    "sourceHeight": 1080,
+    "aspect": 1.777778,
+    "roles": [
+      "gallery"
+    ],
+    "widths": [
+      {
+        "w": 400,
+        "h": 225,
+        "jpg": 12064,
+        "avif": 7369,
+        "bpp": 1.07
+      },
+      {
+        "w": 600,
+        "h": 338,
+        "jpg": 23933,
+        "avif": 13331,
+        "bpp": 0.94
+      },
+      {
+        "w": 900,
+        "h": 506,
+        "jpg": 49577,
+        "avif": 25025,
+        "bpp": 0.87
+      },
+      {
+        "w": 1280,
+        "h": 720,
+        "jpg": 89758,
+        "avif": 40768,
+        "bpp": 0.78
+      },
+      {
+        "w": 1920,
+        "h": 1080,
+        "jpg": 185497,
+        "avif": 84412,
+        "bpp": 0.72
+      }
+    ]
+  },
   "mcp-article-02-architecture": {
     "slug": "mcp-article-02-architecture",
     "source": "images/mcp-article-02-architecture.png",
@@ -814,6 +861,194 @@
         "jpg": 193210,
         "avif": 71255,
         "bpp": 0.19
+      }
+    ]
+  },
+  "desktop-article-03-chain": {
+    "slug": "desktop-article-03-chain",
+    "source": "images/desktop-article-03-chain.jpg",
+    "sourceWidth": 1920,
+    "sourceHeight": 1080,
+    "aspect": 1.777778,
+    "roles": [
+      "figure"
+    ],
+    "widths": [
+      {
+        "w": 400,
+        "h": 225,
+        "jpg": 12285,
+        "avif": 6966,
+        "bpp": 1.09
+      },
+      {
+        "w": 700,
+        "h": 394,
+        "jpg": 30387,
+        "avif": 14506,
+        "bpp": 0.88
+      },
+      {
+        "w": 1050,
+        "h": 591,
+        "jpg": 53628,
+        "avif": 22511,
+        "bpp": 0.69
+      },
+      {
+        "w": 1400,
+        "h": 788,
+        "jpg": 79171,
+        "avif": 33480,
+        "bpp": 0.57
+      },
+      {
+        "w": 1920,
+        "h": 1080,
+        "jpg": 119081,
+        "avif": 51154,
+        "bpp": 0.46
+      }
+    ]
+  },
+  "desktop-article-04-calc": {
+    "slug": "desktop-article-04-calc",
+    "source": "images/desktop-article-04-calc.jpg",
+    "sourceWidth": 1920,
+    "sourceHeight": 1080,
+    "aspect": 1.777778,
+    "roles": [
+      "figure"
+    ],
+    "widths": [
+      {
+        "w": 400,
+        "h": 225,
+        "jpg": 14922,
+        "avif": 9363,
+        "bpp": 1.33
+      },
+      {
+        "w": 700,
+        "h": 394,
+        "jpg": 38362,
+        "avif": 21871,
+        "bpp": 1.11
+      },
+      {
+        "w": 1050,
+        "h": 591,
+        "jpg": 73162,
+        "avif": 40331,
+        "bpp": 0.94
+      },
+      {
+        "w": 1400,
+        "h": 788,
+        "jpg": 115672,
+        "avif": 59854,
+        "bpp": 0.84
+      },
+      {
+        "w": 1920,
+        "h": 1080,
+        "jpg": 182010,
+        "avif": 89924,
+        "bpp": 0.7
+      }
+    ]
+  },
+  "desktop-article-07-servers": {
+    "slug": "desktop-article-07-servers",
+    "source": "images/desktop-article-07-servers.jpg",
+    "sourceWidth": 1920,
+    "sourceHeight": 1080,
+    "aspect": 1.777778,
+    "roles": [
+      "figure"
+    ],
+    "widths": [
+      {
+        "w": 400,
+        "h": 225,
+        "jpg": 8689,
+        "avif": 4865,
+        "bpp": 0.77
+      },
+      {
+        "w": 700,
+        "h": 394,
+        "jpg": 20487,
+        "avif": 9806,
+        "bpp": 0.59
+      },
+      {
+        "w": 1050,
+        "h": 591,
+        "jpg": 36738,
+        "avif": 16693,
+        "bpp": 0.47
+      },
+      {
+        "w": 1400,
+        "h": 788,
+        "jpg": 54136,
+        "avif": 24043,
+        "bpp": 0.39
+      },
+      {
+        "w": 1920,
+        "h": 1080,
+        "jpg": 81418,
+        "avif": 36148,
+        "bpp": 0.31
+      }
+    ]
+  },
+  "desktop-article-08-check": {
+    "slug": "desktop-article-08-check",
+    "source": "images/desktop-article-08-check.jpg",
+    "sourceWidth": 1920,
+    "sourceHeight": 1080,
+    "aspect": 1.777778,
+    "roles": [
+      "figure"
+    ],
+    "widths": [
+      {
+        "w": 400,
+        "h": 225,
+        "jpg": 15844,
+        "avif": 9753,
+        "bpp": 1.41
+      },
+      {
+        "w": 700,
+        "h": 394,
+        "jpg": 40071,
+        "avif": 21917,
+        "bpp": 1.16
+      },
+      {
+        "w": 1050,
+        "h": 591,
+        "jpg": 74212,
+        "avif": 39474,
+        "bpp": 0.96
+      },
+      {
+        "w": 1400,
+        "h": 788,
+        "jpg": 116435,
+        "avif": 57520,
+        "bpp": 0.84
+      },
+      {
+        "w": 1920,
+        "h": 1080,
+        "jpg": 184551,
+        "avif": 88993,
+        "bpp": 0.71
       }
     ]
   },
@@ -1906,6 +2141,23 @@
         "jpg": 97418,
         "avif": 47979,
         "bpp": 1.03
+      }
+    ]
+  },
+  "desktop-article-01-hero-og": {
+    "slug": "desktop-article-01-hero-og",
+    "source": "images/desktop-article-01-hero.jpg",
+    "roles": [
+      "crop"
+    ],
+    "aspect": 1.9047619047619047,
+    "widths": [
+      {
+        "w": 1200,
+        "h": 630,
+        "jpg": 77793,
+        "avif": 36977,
+        "bpp": 0.82
       }
     ]
   },

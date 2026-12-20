@@ -7,7 +7,8 @@
   "a1_alt_short": "Martin Motlík pracuje na notebooku, obklopený ikonami asistentů AI",
   "chips_aria": "Filtrovat podle kategorie",
   "menu_close": "Zavřít menu",
-  "a2_alt": "Odpověď ChatGPT porovnávající revize R02 a R03 bytového domu vedle webového 3D prohlížeče s revizí R03: troje dveře ve 3. obytném podlaží, kterým stále chybí požární odolnost, jsou červené, technické rozvody jsou barevně podle systému a panel Checks ukazuje 13 ze 14 splněných požadavků."
+  "a2_alt": "Odpověď ChatGPT porovnávající revize R02 a R03 bytového domu vedle webového 3D prohlížeče s revizí R03: troje dveře ve 3. obytném podlaží, kterým stále chybí požární odolnost, jsou červené, technické rozvody jsou barevně podle systému a panel Checks ukazuje 13 ze 14 splněných požadavků.",
+  "a3_alt": "Dvě karty spojené tenkou čarou: vlevo „Browser“ s ikonou glóbu na modrém pozadí z proudících světelných pruhů, vpravo „Desktop“ s ikonou čipu před konstrukcí ocelové haly, obarvenou podle deformací, na tmavém pozadí."
  },
  "chrome": {
   "nav_references": "Reference",
@@ -42,7 +43,11 @@
   "menu_label": "Menu",
   "menu_language": "Jazyk",
   "footer_privacy": "Ochrana osobních údajů",
-  "footer_cookies": "Nastavení cookies"
+  "footer_cookies": "Nastavení cookies",
+  "a3_title": "Váš desktop se právě stal backendem: éra konektorů",
+  "a3_ex": "BIM je dnes ve stavebnictví samozřejmost a o tom, kdo zůstane konkurenceschopný, rozhoduje propojitelnost. Z mého vlastního pracovního týdne: co se přesunulo do záložky prohlížeče, co zůstává na desktopu a jak Dlubal CALC v prohlížeči bere čísla z řešiče RFEM 6 na mém druhém počítači.",
+  "date_a3": "20. prosince 2026",
+  "read_9": "9 min čtení"
  },
  "meta": {
   "description": "Praktické texty o zavádění AI, marketingu inženýrského softwaru a webových ekosystémech, které inženýři opravdu používají. Poznatky z přesunu AEC do prohlížeče.",

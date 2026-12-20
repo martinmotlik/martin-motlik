@@ -62,6 +62,7 @@ const IMAGES = {
   'images/ai-search-hero.jpg':                 'gallery',
   // "A power outlet for AI" (MCP): hero and figures 1-6, the trust and timeline images.
   'images/mcp-article-01-hero.png':            'gallery',
+  'images/desktop-article-01-hero.jpg':        'gallery',
   'images/mcp-article-02-architecture.png':    'figure',
   'images/mcp-article-03-code.png':            'figure',
   'images/mcp-article-04-tools.png':           'figure',
@@ -70,6 +71,11 @@ const IMAGES = {
   'images/mcp-article-07-under-the-hood.png':  'figure',
   'images/mcp-article-08-two-ais.png':         'figure',
   'images/mcp-article-11-timeline.png':        'figure',
+  // Article #3 (desktop-became-a-backend): screen captures, 1920 px sources.
+  'images/desktop-article-03-chain.jpg':       'figure',
+  'images/desktop-article-04-calc.jpg':        'figure',
+  'images/desktop-article-07-servers.jpg':     'figure',
+  'images/desktop-article-08-check.jpg':       'figure',
   'references/ifc-verify/cover.png':           'card',
   'references/nascc-card/vizualizace1.png':    'card',
   'references/mass-timber-card/render-card.png': 'card',
@@ -203,6 +209,7 @@ const CROPS = {
   // declared as 1200x630 in the article's meta tags.
   'images/ai-search-hero.jpg': { slug: 'ai-search-hero-og', ratio: 1200 / 630, widths: [1200] },
   'images/mcp-article-01-hero.png': { slug: 'mcp-article-01-hero-og', ratio: 1200 / 630, widths: [1200] },
+  'images/desktop-article-01-hero.jpg': { slug: 'desktop-article-01-hero-og', ratio: 1200 / 630, widths: [1200] },
 };
 
 // Reference-page filmstrip thumbnails sit in 3:2 boxes, but the sources are

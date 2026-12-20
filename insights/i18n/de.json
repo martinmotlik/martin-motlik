@@ -7,7 +7,8 @@
   "a1_alt_short": "Martin Motlík arbeitet am Laptop, umgeben von den Symbolen von KI-Assistenten",
   "chips_aria": "Nach Kategorie filtern",
   "menu_close": "Menü schließen",
-  "a2_alt": "Die Antwort von ChatGPT, die die Revisionen R02 und R03 eines Wohngebäudes vergleicht, neben einem webbasierten 3D-Viewer mit Revision R03: Die drei Türen im 3. Wohngeschoss, denen noch die Feuerwiderstandsklasse fehlt, sind rot, die Haustechnik ist nach System eingefärbt, und das Checks-Panel zeigt 13 von 14 erfüllten Anforderungen."
+  "a2_alt": "Die Antwort von ChatGPT, die die Revisionen R02 und R03 eines Wohngebäudes vergleicht, neben einem webbasierten 3D-Viewer mit Revision R03: Die drei Türen im 3. Wohngeschoss, denen noch die Feuerwiderstandsklasse fehlt, sind rot, die Haustechnik ist nach System eingefärbt, und das Checks-Panel zeigt 13 von 14 erfüllten Anforderungen.",
+  "a3_alt": "Zwei Karten, verbunden durch eine dünne Linie: links „Browser“ mit einem Globus-Symbol auf blauem Hintergrund aus fließenden Lichtstreifen, rechts „Desktop“ mit einem Chip-Symbol vor dem Tragwerk einer Stahlhalle, eingefärbt nach ihren Verformungen, auf dunklem Hintergrund."
  },
  "chrome": {
   "nav_references": "Referenzen",
@@ -42,7 +43,11 @@
   "menu_label": "Menü",
   "menu_language": "Sprache",
   "footer_privacy": "Datenschutz",
-  "footer_cookies": "Cookie-Einstellungen"
+  "footer_cookies": "Cookie-Einstellungen",
+  "a3_title": "Ihr Desktop wird zum Backend: das Zeitalter der Konnektoren",
+  "a3_ex": "BIM ist im Bauwesen heute die Basis, und über die Wettbewerbsfähigkeit entscheidet die Konnektivität. Aus meiner eigenen Arbeitswoche: Was in einen Browser-Tab gewandert ist, was auf dem Desktop bleibt und wie Dlubal CALC im Browser seine Zahlen vom RFEM-6-Solver auf meinem zweiten PC bezieht.",
+  "date_a3": "20. Dezember 2026",
+  "read_9": "9 Min. Lesezeit"
  },
  "meta": {
   "description": "Praxisnahe Texte über KI-Einführung, Marketing für Ingenieursoftware und Web-Ökosysteme, die Ingenieure wirklich nutzen. Notizen vom Umzug des AEC in den Browser.",

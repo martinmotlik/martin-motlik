@@ -1,0 +1,529 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.910
+<v Martin>While I was writing this article, I counted the connections plugged into the AI assistant I work with every day.
+
+2
+00:00:07.620 --> 00:00:11.930
+<v Martin>Mail, calendar and files. The design tool and the social scheduler.
+
+3
+00:00:12.060 --> 00:00:22.690
+<v Martin>The voice studio you're listening to right now. A learning platform I help run, my own Mac, and a small server I wrote myself, so the assistant can open my IFC test model.
+
+4
+00:00:22.920 --> 00:00:33.110
+<v Martin>That's more than ten. And I mostly work for Dlubal Software, where I use countless others, because connecting our software this way is exactly the path we're on right now.
+
+5
+00:00:33.400 --> 00:00:39.510
+<v Martin>Not one of them is a new program. Each one is just a line between programs I already had.
+
+6
+00:00:40.880 --> 00:00:47.550
+<v Martin>Welcome back to Insights. I'm Martin Motlík, and I work where software meets structural engineering.
+
+7
+00:00:47.960 --> 00:00:52.170
+<v Martin>This episode is a little different. There's no Sarah today, just me.
+
+8
+00:00:52.440 --> 00:00:57.510
+<v Martin>That's because everything you'll hear comes from my own working week, not from a market survey.
+
+9
+00:00:57.520 --> 00:01:03.810
+<v Martin>And I'm convinced of one thing. In AEC, BIM no longer sets a firm or a product apart.
+
+10
+00:01:03.940 --> 00:01:08.510
+<v Martin>It's simply expected. What decides who's competitive now is connectivity.
+
+11
+00:01:08.920 --> 00:01:12.990
+<v Martin>I also build my own model-review software, so you'll hear about that too.
+
+12
+00:01:13.200 --> 00:01:14.310
+<v Martin>Let's take it apart.
+
+13
+00:01:15.120 --> 00:01:18.570
+<v Martin>Let me start with what my week actually looks like.
+
+14
+00:01:18.840 --> 00:01:23.720
+<v Martin>Most of it happens in a browser, and the interesting part is what doesn't.
+
+15
+00:01:23.720 --> 00:01:28.570
+<v Martin>In my browser tabs, I have web applications and platforms.
+
+16
+00:01:29.120 --> 00:01:39.670
+<v Martin>Design files, the website I run, analytics, the AI assistant, the voice studio, and the 3D viewer of my own model-review prototype.
+
+17
+00:01:40.180 --> 00:01:47.250
+<v Martin>And lately, thanks to my work for Dlubal Software, Dlubal CALC has become one of my main work tools.
+
+18
+00:01:47.740 --> 00:01:50.530
+<v Martin>On the desktop, there's RFEM 6.
+
+19
+00:01:50.780 --> 00:01:56.110
+<v Martin>It's a Windows program, so it lives on a second PC, right next to my Mac.
+
+20
+00:01:56.520 --> 00:02:00.050
+<v Martin>The line between the two isn't old versus new.
+
+21
+00:02:00.280 --> 00:02:04.670
+<v Martin>What stayed on the desktop creates geometry or computes results.
+
+22
+00:02:05.040 --> 00:02:10.090
+<v Martin>What reviews, publishes or explains has moved into a browser tab.
+
+23
+00:02:10.680 --> 00:02:14.370
+<v Martin>Creation stayed heavy, and conversation got light.
+
+24
+00:02:14.800 --> 00:02:18.810
+<v Martin>For a long time, those two worlds didn't talk to each other.
+
+25
+00:02:19.000 --> 00:02:26.450
+<v Martin>I was the connection. I'd export here, upload there, and copy a number from one window into another.
+
+26
+00:02:27.140 --> 00:02:28.430
+<v Martin>I was the cable.
+
+27
+00:02:28.900 --> 00:02:38.970
+<v Martin>That's what changed. Every day, I work in a lot of web applications, and behind some of them, a desktop program is doing the actual work.
+
+28
+00:02:39.180 --> 00:02:43.200
+<v Martin>And the part I really enjoy is that I don't have to leave Claude.
+
+29
+00:02:43.200 --> 00:02:50.650
+<v Martin>From that one environment, I control several applications at the same time, through MCP connectors.
+
+30
+00:02:51.620 --> 00:02:58.850
+<v Martin>So this is how I judge a program now. It's worth as much as what it can reach, and what can reach it.
+
+31
+00:02:59.420 --> 00:03:07.710
+<v Martin>BIM has won. A model with data in it is simply where a project starts, the way a CAD drawing was twenty years ago.
+
+32
+00:03:07.980 --> 00:03:12.630
+<v Martin>But that also means BIM no longer answers the question, "Why you?"
+
+33
+00:03:12.840 --> 00:03:19.430
+<v Martin>And I'd go one step further. I don't think we should be bothering users with file-format conversions anymore.
+
+34
+00:03:19.980 --> 00:03:30.250
+<v Martin>Converting formats is a given. Whether someone sends me an IFC file or something else, I just need to open it somewhere, ideally through a connector, right in the browser.
+
+35
+00:03:30.740 --> 00:03:33.730
+<v Martin>The format question was interesting before AI.
+
+36
+00:03:34.060 --> 00:03:39.720
+<v Martin>Today, when we can work with almost any file the way we want, I don't think formats matter much.
+
+37
+00:03:39.720 --> 00:03:44.250
+<v Martin>What matters is having the right connectors, or building them.
+
+38
+00:03:44.460 --> 00:03:49.530
+<v Martin>So let's focus on opening any file, quickly and well, in a web interface.
+
+39
+00:03:50.140 --> 00:03:54.410
+<v Martin>What convinced me that connectivity matters most was my own prototype.
+
+40
+00:03:54.720 --> 00:03:59.310
+<v Martin>I wrote a small MCP server for it, with six read-only tools.
+
+41
+00:03:59.600 --> 00:04:08.330
+<v Martin>With it, ChatGPT and Gemini can list the elements in my test model, check it against information requirements, and compare two revisions.
+
+42
+00:04:08.500 --> 00:04:11.870
+<v Martin>And the prototype didn't get a single new button.
+
+43
+00:04:12.020 --> 00:04:16.030
+<v Martin>The program stayed what it was. It just became reachable.
+
+44
+00:04:16.540 --> 00:04:18.410
+<v Martin>Vendors talk this way now too.
+
+45
+00:04:18.780 --> 00:04:34.350
+<v Martin>Autodesk calls Revit a "Forma Connected Client." When the largest vendor in our industry describes its flagship desktop program by what it connects to, connectivity has become a product parameter, right next to solver speed and design standards.
+
+46
+00:04:34.780 --> 00:04:39.050
+<v Martin>Which brings me back to that second PC next to my Mac.
+
+47
+00:04:39.500 --> 00:04:47.450
+<v Martin>The browser is becoming the place where I ask, and the desktop program is becoming the place where the work gets done.
+
+48
+00:04:48.140 --> 00:04:50.950
+<v Martin>RFEM still runs there, as it always did.
+
+49
+00:04:51.240 --> 00:04:53.990
+<v Martin>What changed is how I reach it.
+
+50
+00:04:54.320 --> 00:05:00.870
+<v Martin>As I said at the start, I mostly work for Dlubal Software, so take this example with that in mind.
+
+51
+00:05:01.150 --> 00:05:05.950
+<v Martin>I use it because I work with the product, and its documentation is public.
+
+52
+00:05:06.880 --> 00:05:12.410
+<v Martin>Dlubal CALC is an AI workspace for structural engineers, and it runs in the browser.
+
+53
+00:05:12.960 --> 00:05:20.830
+<v Martin>When a request needs a real analysis, CALC hands it to the Dlubal Connector, a small helper program on the PC.
+
+54
+00:05:21.460 --> 00:05:29.110
+<v Martin>The Connector passes it to RFEM 6 through the Dlubal API, the same interface you'd use from a Python script.
+
+55
+00:05:29.560 --> 00:05:35.850
+<v Martin>RFEM has to be licensed and running on that computer, but it doesn't have to be reachable from the internet.
+
+56
+00:05:36.120 --> 00:05:39.290
+<v Martin>So the solver I trust still does the work.
+
+57
+00:05:39.520 --> 00:05:42.670
+<v Martin>I've just stopped clicking through it, step by step.
+
+58
+00:05:43.080 --> 00:05:49.890
+<v Martin>And here's the part I like. The same workspace also opens as a panel inside RFEM.
+
+59
+00:05:50.060 --> 00:05:56.740
+<v Martin>So the web app sits inside the desktop program, and the desktop program sits behind the web app.
+
+60
+00:05:56.740 --> 00:06:01.970
+<v Martin>They're no longer two products. They're two ends of one connection.
+
+61
+00:06:02.860 --> 00:06:10.290
+<v Martin>What I value in CALC isn't the chat. It's that one environment connects things that used to live in five different windows.
+
+62
+00:06:10.700 --> 00:06:16.190
+<v Martin>A design-standard question, a member check and the report all happen in one place.
+
+63
+00:06:16.620 --> 00:06:22.570
+<v Martin>And every number tells you where it came from: the solver, a calculation skill, or the language model.
+
+64
+00:06:23.040 --> 00:06:28.490
+<v Martin>For the figures in this article, I asked CALC about a steel hall that was open on my second PC.
+
+65
+00:06:29.160 --> 00:06:31.970
+<v Martin>What's the maximum displacement under self-weight?
+
+66
+00:06:32.400 --> 00:06:38.550
+<v Martin>The answer came back as 24.0 mm, and it named the RFEM results table the number came from.
+
+67
+00:06:38.800 --> 00:06:44.150
+<v Martin>In RFEM itself, the color scale tops out at 0.944 in.
+
+68
+00:06:44.520 --> 00:06:47.790
+<v Martin>That's the same value. It's the solver's number.
+
+69
+00:06:48.200 --> 00:06:54.070
+<v Martin>I'm biased, and I'll say it anyway: in structural analysis, I see CALC as a pioneer.
+
+70
+00:06:54.420 --> 00:07:05.190
+<v Martin>Dlubal opened RFEM 6 to AI assistants with an MCP server in January 2026, and CALC builds a whole working environment on top of that connection.
+
+71
+00:07:05.580 --> 00:07:09.610
+<v Martin>The solver was always good. What's new is that it's connected.
+
+72
+00:07:10.220 --> 00:07:17.390
+<v Martin>One thing doesn't change, though. Dlubal says it plainly about CALC reports: the final sign-off stays with you.
+
+73
+00:07:17.600 --> 00:07:20.150
+<v Martin>And that's true for every tool in this episode.
+
+74
+00:07:20.660 --> 00:07:27.250
+<v Martin>I'm building my own browser application for IFC models, a prototype where I try out new features.
+
+75
+00:07:27.600 --> 00:07:34.890
+<v Martin>And I do it for one simple reason: most people who need to review a model don't own the software it was made in.
+
+76
+00:07:35.160 --> 00:07:41.460
+<v Martin>The 3D viewer was the hard part. Section planes, shading, fast picking in a large model.
+
+77
+00:07:41.460 --> 00:07:46.650
+<v Martin>That used to be a reason to stay on the desktop. Today it runs in a browser tab.
+
+78
+00:07:46.980 --> 00:07:49.270
+<v Martin>That work led me to three decisions.
+
+79
+00:07:49.540 --> 00:07:52.510
+<v Martin>The first is that the link is the feature.
+
+80
+00:07:52.780 --> 00:07:58.830
+<v Martin>In my MCP test, the answer ended with a link that opened the model with three doors highlighted.
+
+81
+00:07:59.080 --> 00:08:02.710
+<v Martin>A link fits into an email, a chat message or an issue.
+
+82
+00:08:02.840 --> 00:08:04.670
+<v Martin>A desktop file doesn't.
+
+83
+00:08:04.780 --> 00:08:07.790
+<v Martin>The second is that authoring stays where it is.
+
+84
+00:08:07.920 --> 00:08:11.520
+<v Martin>Nobody reviews my test model in the program it was built in.
+
+85
+00:08:11.520 --> 00:08:16.600
+<v Martin>So the Revit plug-in I've scoped does just one thing: it publishes the model to the web.
+
+86
+00:08:16.600 --> 00:08:20.710
+<v Martin>And the third is a connector rather than my own chatbot.
+
+87
+00:08:21.040 --> 00:08:29.690
+<v Martin>Instead of building an AI panel into the prototype, I'm considering a connector, so people can bring the AI assistant their firm already pays for.
+
+88
+00:08:29.800 --> 00:08:32.930
+<v Martin>That's less code for me, and less to learn for them.
+
+89
+00:08:33.780 --> 00:08:36.970
+<v Martin>Now, not everything belongs in a browser tab.
+
+90
+00:08:37.080 --> 00:08:40.730
+<v Martin>And the reasons are engineering reasons, not nostalgia.
+
+91
+00:08:41.220 --> 00:08:50.910
+<v Martin>Heavy computation is the first. A large nonlinear analysis belongs on a workstation or a server, and the backend pattern keeps it there.
+
+92
+00:08:51.240 --> 00:08:55.990
+<v Martin>Then there's offline work. A jobsite, or a client's closed network.
+
+93
+00:08:56.260 --> 00:09:04.350
+<v Martin>Or the most ordinary case of all: I'm on a train, we go into a tunnel, the connection drops, and the web app drops with it.
+
+94
+00:09:04.500 --> 00:09:07.810
+<v Martin>A browser tab without a connection is an empty one.
+
+95
+00:09:08.540 --> 00:09:16.790
+<v Martin>Not all of us have Starlink everywhere yet. But the internet is reaching more and more places on the planet, and it's only moving forward.
+
+96
+00:09:17.260 --> 00:09:21.150
+<v Martin>I think one day we won't even talk about web apps being unavailable.
+
+97
+00:09:22.140 --> 00:09:28.750
+<v Martin>Reproducibility matters too. A desktop program has a version number I can write into a calculation report.
+
+98
+00:09:28.960 --> 00:09:31.770
+<v Martin>A web app updates when the vendor decides.
+
+99
+00:09:32.180 --> 00:09:37.870
+<v Martin>If a calculation is questioned in ten years, I want to know which version produced the number.
+
+100
+00:09:38.180 --> 00:09:42.730
+<v Martin>And then there's data. Every connector is also a path for data.
+
+101
+00:09:43.120 --> 00:09:46.910
+<v Martin>I want to know where project data travels and where it rests.
+
+102
+00:09:47.240 --> 00:09:51.450
+<v Martin>It's the contracts that set the rules, not the vendor's landing page.
+
+103
+00:09:51.780 --> 00:09:57.070
+<v Martin>In my own work, I haven't yet had a connector read something wrong or hand me a wrong result.
+
+104
+00:09:57.360 --> 00:10:04.250
+<v Martin>The real work is in the setup: what exactly the connector may read, and where it can and can't reach.
+
+105
+00:10:04.580 --> 00:10:07.420
+<v Martin>And I think we'll spend a lot of time on roles.
+
+106
+00:10:07.420 --> 00:10:13.950
+<v Martin>When several colleagues use the same connectors, each of them should reach only what their role needs.
+
+107
+00:10:15.020 --> 00:10:22.410
+<v Martin>So where is all this heading? My guess is that desktop programs will be used more than ever, and opened less.
+
+108
+00:10:22.820 --> 00:10:31.730
+<v Martin>I think desktop development will focus, above all, on connectivity, because connectivity opens new ways to control and work with software.
+
+109
+00:10:31.800 --> 00:10:37.690
+<v Martin>Not with a mouse and a keyboard inside the program, but in a web chat, for example, by voice.
+
+110
+00:10:38.200 --> 00:10:46.370
+<v Martin>Once a program can be driven through an API or an MCP server, its window becomes the place for the hard cases and the final check.
+
+111
+00:10:46.580 --> 00:10:49.550
+<v Martin>A small corner of my week already works like this.
+
+112
+00:10:49.620 --> 00:10:56.850
+<v Martin>An agent runs on my Mac, reaches a platform through a connector, prepares a routine decision, and emails me a proposal.
+
+113
+00:10:57.040 --> 00:10:59.970
+<v Martin>It only acts after I reply, "Approved."
+
+114
+00:11:00.340 --> 00:11:07.970
+<v Martin>The web is moving the same way. On engineering-software websites, I work with location-based content almost every day.
+
+115
+00:11:08.160 --> 00:11:13.330
+<v Martin>One URL shows different content to a visitor in Vancouver and to a visitor in Munich.
+
+116
+00:11:13.600 --> 00:11:18.210
+<v Martin>An installed program learns your language and design standards from a settings dialog.
+
+117
+00:11:18.380 --> 00:11:21.890
+<v Martin>A connected one can know your market before the first click.
+
+118
+00:11:22.300 --> 00:11:27.130
+<v Martin>So I see three futures for a desktop program, and none of them is extinction.
+
+119
+00:11:27.460 --> 00:11:37.010
+<v Martin>It becomes an engine behind a web or AI front end, a connected client synced with a cloud platform, or a specialist tool, offline and heavy.
+
+120
+00:11:37.240 --> 00:11:41.410
+<v Martin>Only in that last case is the program's own interface still the product.
+
+121
+00:11:41.660 --> 00:11:46.700
+<v Martin>For engineers, that means the skill that ages best isn't knowing where a button is.
+
+122
+00:11:46.700 --> 00:11:50.650
+<v Martin>It's knowing what to ask the program, and whether its answer is right.
+
+123
+00:11:51.340 --> 00:11:58.710
+<v Martin>And there's one question I can't answer yet. When an agent runs my licensed program all night, who is the user?
+
+124
+00:11:59.080 --> 00:12:03.830
+<v Martin>If I had to put this whole episode into one line, it would be this.
+
+125
+00:12:04.500 --> 00:12:09.610
+<v Martin>BIM is the baseline. Connectivity is what separates tools and teams now.
+
+126
+00:12:09.840 --> 00:12:15.250
+<v Martin>The browser is where the connections meet, and the desktop program is the engine they reach.
+
+127
+00:12:15.600 --> 00:12:20.350
+<v Martin>I don't miss installers, and I don't miss being the cable between two programs.
+
+128
+00:12:20.560 --> 00:12:26.730
+<v Martin>But I do want the solvers I trust to keep existing, and I'm glad they're getting connected instead of replaced.
+
+129
+00:12:27.040 --> 00:12:35.070
+<v Martin>In a few years, asking which of your programs are desktop and which are web will sound like asking which of your files are on the C: drive.
+
+130
+00:12:35.620 --> 00:12:40.590
+<v Martin>The full article, with the screenshots, is on martinmotlik.com, under Insights.
+
+131
+00:12:41.000 --> 00:12:46.630
+<v Martin>And if you see it differently, I'd like to hear it. I'm on LinkedIn, and I'm always happy to compare notes.
+
+132
+00:12:47.000 --> 00:12:50.670
+<v Martin>Thanks for listening, and Merry Christmas. See you in the next one.

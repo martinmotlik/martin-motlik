@@ -333,4 +333,37 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://martinmotlik.com/insights/mcp-power-outlet-for-ai/"/>
   </url>
 
+  <url>
+    <loc>https://martinmotlik.com/insights/desktop-became-a-backend/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://martinmotlik.com/insights/desktop-became-a-backend/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://martinmotlik.com/cs/insights/desktop-se-stal-backendem/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://martinmotlik.com/de/insights/desktop-wird-zum-backend/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://martinmotlik.com/insights/desktop-became-a-backend/"/>
+  </url>
+
+  <url>
+    <loc>https://martinmotlik.com/cs/insights/desktop-se-stal-backendem/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://martinmotlik.com/insights/desktop-became-a-backend/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://martinmotlik.com/cs/insights/desktop-se-stal-backendem/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://martinmotlik.com/de/insights/desktop-wird-zum-backend/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://martinmotlik.com/insights/desktop-became-a-backend/"/>
+  </url>
+
+  <url>
+    <loc>https://martinmotlik.com/de/insights/desktop-wird-zum-backend/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://martinmotlik.com/insights/desktop-became-a-backend/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://martinmotlik.com/cs/insights/desktop-se-stal-backendem/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://martinmotlik.com/de/insights/desktop-wird-zum-backend/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://martinmotlik.com/insights/desktop-became-a-backend/"/>
+  </url>
+
 </urlset>

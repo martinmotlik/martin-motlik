@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<!-- Figure 1 of "Your desktop just became a backend" (desktop-article-02-week).
+     Drawn in the style of article #2's architecture diagram. Render at 1920 × 1080,
+     device scale 2 → Sources/originals/images/desktop-article-02-week.png (3840 × 2160). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="/assets/fonts/inter.css">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1920px;height:1080px}
+  body{background:#F4F5F8;font-family:Inter,system-ui,sans-serif;color:#1B2430;position:relative;overflow:hidden}
+  .lab{position:absolute;font-size:30px;font-weight:600;letter-spacing:.12em;color:#5C6573;text-transform:uppercase}
+  .note{position:absolute;font-size:30px;color:#5C6573}
+  .col{position:absolute;top:250px;width:600px;display:flex;flex-direction:column;gap:22px}
+  .card{background:#fff;border:2px solid #E2E5EB;border-radius:16px;height:122px;padding:0 34px;display:flex;flex-direction:column;justify-content:center}
+  .card b{font-size:40px;font-weight:600;letter-spacing:-.01em}
+  .card span{font-size:28px;color:#5C6573;margin-top:6px}
+  .hub{position:absolute;left:810px;top:290px;width:300px;height:580px;background:#1D5BD8;border-radius:22px;color:#fff;
+       box-shadow:0 0 0 14px rgba(29,91,216,.12);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:14px}
+  .hub small{font-size:26px;font-weight:600;letter-spacing:.14em;opacity:.85}
+  .hub strong{font-size:44px;font-weight:700;letter-spacing:-.01em;line-height:1.1}
+  .hub em{font-style:normal;font-size:26px;opacity:.85;padding:0 26px;line-height:1.35}
+  svg{position:absolute;inset:0}
+</style>
+</head>
+<body>
+  <div class="note" style="right:140px;top:150px">Creation stayed heavy. Conversation went light.</div>
+  <div class="lab" style="left:140px;top:218px">In a tab</div>
+  <div class="lab" style="left:1180px;top:218px">On the desktop</div>
+
+  <svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" stroke="#5C6573" stroke-width="2">
+    <path d="M740 351 H810 M740 495 H810 M740 639 H810 M740 783 H810 M1110 423 H1180 M1110 711 H1180"/>
+    <g fill="#fff">
+      <circle cx="740" cy="351" r="6"/><circle cx="740" cy="495" r="6"/><circle cx="740" cy="639" r="6"/><circle cx="740" cy="783" r="6"/>
+      <circle cx="1180" cy="423" r="6"/><circle cx="1180" cy="711" r="6"/>
+    </g>
+  </svg>
+
+  <div class="col" style="left:140px;top:290px">
+    <div class="card"><b>Review</b><span>models in a 3D viewer, design files</span></div>
+    <div class="card"><b>Publish</b><span>the website, the podcast</span></div>
+    <div class="card"><b>Coordinate</b><span>mail, calendar, files</span></div>
+    <div class="card"><b>Explain</b><span>the AI assistant, analytics</span></div>
+  </div>
+
+  <div class="hub">
+    <small>BETWEEN THEM</small>
+    <strong>Connectors</strong>
+    <em>instead of me exporting, uploading and copying numbers</em>
+  </div>
+
+  <div class="col" style="left:1180px;top:362px;gap:166px">
+    <div class="card"><b>Model</b><span>the modeling program for my test building</span></div>
+    <div class="card"><b>Compute</b><span>RFEM 6 on a second PC</span></div>
+  </div>
+</body>
+</html>
