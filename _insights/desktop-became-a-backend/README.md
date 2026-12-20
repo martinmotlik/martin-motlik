@@ -25,7 +25,7 @@ Check anytime: `python3 tools/insights/check-package.py desktop-became-a-backend
 - [ ] 6 Social posts approved
 - [ ] 6 Instagram teaser approved and rendered
 - [x] 7 QA done 2026-12-20: `check-package.py` (all pre-release items), `build-i18n --check`, EN/CS/DE preview 1440/375 px, SEO/GEO (title, description ≤ 165, canonical, hreflang ×4, OG/Twitter, TechArticle + PodcastEpisode + BreadcrumbList JSON-LD, 4 citations, sitemap with alternates, llms.txt, robots.txt), numbers and links identical per block in EN/CS/DE, feed item (guid, enclosure length, duration, chapters, captions)
-- [ ] 8 Released ("nasaď na produkci"), live checks
+- [x] 8 Released 2026-12-20 (commit 1b78a2a on `main`), live checks: EN/CS/DE article, /insights/, podcast page, sitemap, llms.txt, feed item (12:45, enclosure 18,525,661 B via op3), MP3, VTT, chapters, cover · Apple Podcasts and Spotify pick it up from the feed within hours
 - [ ] 9 Archived on Drive, `package.json` → `drive` filled
 
 ## Open before approval

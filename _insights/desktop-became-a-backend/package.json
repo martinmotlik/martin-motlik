@@ -15,8 +15,8 @@
  "episode": "ep003-desktop-became-a-backend",
  "teasers": [],
  "published": {
-  "article": "",
-  "episode": ""
+  "article": "2026-12-20",
+  "episode": "2026-12-20T12:45:00+01:00"
  },
  "site": {
   "_about": "On the site: tools/build-i18n.py builds the CS/DE versions, sitemap entry and list card from this block and \"urls\".",
