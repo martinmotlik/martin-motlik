@@ -56,6 +56,9 @@ const IMAGES = {
   'images/ai-bg.jpg':                          'hero',
   'images/services-hero.png':                  'hero',
   'images/martin-motlik-portrait.png':         'portrait',
+  // Season's greetings card (4:5), shown at up to ~424 px in the greeting
+  // dialog (/assets/season.js), so the portrait ladder covers 2x screens.
+  'images/season-greeting-2026.jpg':           'portrait',
   'images/imtc.jpg':                           'card',
   // Insights: article cover, shown full-width on the article page and as a
   // 16:10 card on the list page, so it needs the gallery ladder's range.

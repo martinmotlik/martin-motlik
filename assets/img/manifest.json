@@ -188,6 +188,46 @@
       }
     ]
   },
+  "season-greeting-2026": {
+    "slug": "season-greeting-2026",
+    "source": "images/season-greeting-2026.jpg",
+    "sourceWidth": 1600,
+    "sourceHeight": 2000,
+    "aspect": 0.8,
+    "roles": [
+      "portrait"
+    ],
+    "widths": [
+      {
+        "w": 360,
+        "h": 450,
+        "jpg": 34163,
+        "avif": 19563,
+        "bpp": 1.69
+      },
+      {
+        "w": 540,
+        "h": 675,
+        "jpg": 63138,
+        "avif": 35441,
+        "bpp": 1.39
+      },
+      {
+        "w": 720,
+        "h": 900,
+        "jpg": 97309,
+        "avif": 54028,
+        "bpp": 1.2
+      },
+      {
+        "w": 1080,
+        "h": 1350,
+        "jpg": 185484,
+        "avif": 103544,
+        "bpp": 1.02
+      }
+    ]
+  },
   "imtc": {
     "slug": "imtc",
     "source": "images/imtc.jpg",
