@@ -175,7 +175,7 @@
     wrap.className = 'sg-wrap';
     wrap.innerHTML =
       '<div class="sg-backdrop"></div>' +
-      '<button type="button" class="sg-close" aria-label="' + esc(t.close) + '"><span aria-hidden="true">ESC</span><i aria-hidden="true">×</i></button>' +
+      '<button type="button" class="sg-close" aria-label="' + esc(t.close) + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' +
       '<div class="sg-stage">' +
         '<div class="sg-dialog" role="dialog" aria-modal="true" aria-labelledby="sg-title">' +
           '<picture><source type="image/avif" srcset="' + srcset('avif') + '" sizes="(max-width: 859px) 320px, 424px">' +
@@ -205,7 +205,7 @@
     root.classList.remove('sg-open');
     behind(false);
     if (location.hash === HASH) history.replaceState(null, '', location.pathname + location.search);
-    setTimeout(function () { w.remove(); }, reduced ? 0 : 320);
+    setTimeout(function () { w.remove(); }, reduced ? 0 : 240);
     var f = lastFocus && document.contains(lastFocus) && lastFocus !== document.body ? lastFocus : btn;
     if (f) f.focus({ preventScroll: true });
   }
